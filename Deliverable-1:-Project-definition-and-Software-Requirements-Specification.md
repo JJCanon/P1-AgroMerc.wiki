@@ -101,7 +101,7 @@ The target users include:
 
 ## 2. References
 
-**  -Search Products **
+**-Search Products **
 
   
 
