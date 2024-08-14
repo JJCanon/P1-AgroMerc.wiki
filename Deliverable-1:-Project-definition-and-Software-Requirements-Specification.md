@@ -102,7 +102,7 @@ The target users include:
   - A business model where producers sell directly to consumers without intermediaries.
 
 ## 2. References
-- **a.)** 
+
   -# Search Products 
 
   
@@ -312,3 +312,177 @@ The target users include:
 - Break-Even Point: Determine the minimum number of transactions required to cover fixed costs and start generating profits. 
 
 - Return on Investment (ROI): Estimate the time needed to recover the initial investment and achieve profitability.
+
+
+# c. Problem Description 
+
+ 1. Overview of the Problems to be Solved 
+
+  
+
+The software is intended to address several key problems faced by stakeholders in the agronomic sector, specifically in the procurement and supply of agricultural products. These problems are outlined as follows: 
+
+  
+
+ 1.1 Information Fragmentation 
+
+- Description: Currently, information about agronomic products is dispersed across multiple platforms and suppliers, leading to inefficiencies in finding reliable sources. 
+
+- Impact: This fragmentation makes it difficult for users, such as farmers and agricultural businesses, to access comprehensive and up-to-date information about available products. 
+
+  
+
+ 1.2 Lack of Supplier Visibility 
+
+- Description: Small and medium-sized suppliers often struggle to gain adequate visibility in the market, which can limit their business growth and market reach. 
+
+- Impact: Limited visibility results in fewer opportunities for these suppliers to connect with potential buyers, affecting their sales and market presence. 
+
+  
+
+ 1.3 Inconsistent Product Information 
+
+- Description: There is a lack of standardization in the presentation of product information, such as quality, price, and availability, across different sources. 
+
+- Impact: Inconsistent information can lead to confusion and dissatisfaction among buyers, who may receive inaccurate or incomplete details about products. 
+
+  
+
+ 1.4 Inefficient Purchase Process 
+
+- Description: The current purchasing process for agricultural products is often cumbersome, involving multiple steps and intermediaries. 
+
+- Impact: This inefficiency results in longer transaction times and higher costs, which can be detrimental to both buyers and suppliers. 
+
+  
+
+ 1.5 Data Security Concerns 
+
+- Description: Handling sensitive information related to suppliers and transactions poses significant security risks, including potential data breaches. 
+
+- Impact: Security vulnerabilities can lead to loss of trust, legal consequences, and financial damage for both users and the platform. 
+
+  
+
+ 1.6 Scalability Issues 
+
+- Description: As the platform grows, it faces challenges related to handling increased traffic and data volume. 
+
+- Impact: Scalability issues can affect the performance and reliability of the platform, impacting user experience and operational efficiency. 
+
+  
+
+ 2. Purpose of the Software 
+
+  
+
+The purpose of the software is to provide a centralized platform that addresses these problems by: 
+
+  
+
+- Aggregating and standardizing information about agronomic products and suppliers. 
+
+- Enhancing visibility for small and medium-sized suppliers. 
+
+- Streamlining the purchasing process with integrated payment systems and efficient order management. 
+
+- Implementing robust security measures to protect sensitive data. 
+
+- Designing the system to be scalable to accommodate future growth. 
+
+  
+
+By solving these problems, the software aims to improve the efficiency, transparency, and reliability of the agronomic supply chain. 
+
+#d.)
+
+# 3. Specific Requirements
+
+## 3.1. External interfaces 
+
+## 3.2. Functions 
+
+- **User Registration:**
+  - The platform will allow farmers and consumers to register through an online form, which will include data such as name, email, phone number, address, and user type (farmer or consumer).
+
+- **User Authentication:**
+  - The system will authenticate users through a login with email, phone number, and password.
+
+- **Profile Management:**
+  - Users will be able to update and manage their profile, including personal data, payment methods, and bookmarking favorite stores.
+
+- **Product Listing:**
+  - Farmers will be able to list their agricultural products with details such as product name, description, price, quantity available, and product images.
+
+- **Categorized Search:**
+  - Consumers will be able to search for products using a search engine that allows filtering by categories, price, availability, and location.
+
+- **Product Visualization:**
+  - Consumers will be able to view full product details, including images, descriptions, prices, and grower information.
+
+- **Shopping Cart:**
+  - Consumers will be able to add products to a shopping cart, review their selection before proceeding to checkout, and modify the contents of the cart at any time.
+
+- **Messaging System:**
+  - The platform will include an internal messaging system to facilitate direct communication between farmers and consumers.
+
+- **Order Management:**
+  - Consumers will be able to place orders through the platform, selecting products, quantities, and delivery options.
+
+- **Order Confirmation and Tracking:**
+  - Farmers will receive notifications of new orders, manage their acceptance and preparation. Consumers will be able to track the status of their orders through a package tracking system.
+
+- **Payment Processing:**
+  - The platform will integrate secure payment gateways that allow consumers to pay for their orders using credit cards, debit cards, and other digital payment options.
+
+- **Purchase and Transaction History:**
+  - Users will be able to access a history of all their purchases and transactions made on the platform, including details of each order and payment.
+
+- **Invoicing:**
+  - The platform will generate electronic invoices for each transaction made, available for download or printing by the user.
+
+- **Notifications:**
+  - The system will send automatic notifications to users on the status of their orders, available promotions, and relevant updates.
+
+- **Inventory Management:**
+  - Farmers will be able to manage their inventory on the platform, facilitating the updating of available quantities and products on offer.
+
+- **Reporting:**
+  - The platform will provide farmers with tools to generate reports on sales, revenue, best-selling products, and consumer behavior.
+
+- **Coupons and Promotions:**
+  - Growers will be able to create coupons and promotions that consumers can apply to their purchases for discounts or other benefits.
+
+- **Bookmarking of Favorite Stores:**
+  - Consumers will be able to mark certain farmers or stores as favorites to facilitate access to their products in future purchases.
+
+- **Integration with Logistics Services:**
+  - The platform will integrate with logistics providers to facilitate product delivery, and consumers will be able to track shipment in real-time.
+
+- **Lobby:**
+  - Upon logging in, users will be directed to a lobby where they will be presented with the main functionalities, news, featured products, and quick access to their favorite stores.
+
+### 3.3 Usability Requirements
+
+- **User Interface Design:**
+  - The platform's user interface must be intuitive, with clear navigation and easy access to all functionalities.
+  - Design should accommodate users with varying levels of digital literacy, particularly farmers with basic technology skills.
+
+- **Accessibility:**
+  - The platform should be accessible from a range of devices, including desktops, tablets, and smartphones.
+  - The design must adhere to accessibility standards to support users with disabilities.
+
+- **Responsiveness:**
+  - The platform must provide quick response times to user inputs, minimizing delays during product searches, order placements, and other interactions.
+
+- **Ease of Use:**
+  - Users should be able to complete tasks with minimal steps, reducing the learning curve and enhancing user satisfaction.
+
+- **Consistency:**
+  - The design and terminology used across the platform should be consistent, providing a seamless user experience.
+
+- **User Support:**
+  - The platform should offer help features, including tutorials, FAQs, and customer support, to assist users in navigating the platform and resolving issues.
+
+
+ 
