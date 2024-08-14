@@ -462,7 +462,7 @@ By solving these problems, the software aims to improve the efficiency, transpar
 - **Lobby:**
   - Upon logging in, users will be directed to a lobby where they will be presented with the main functionalities, news, featured products, and quick access to their favorite stores.
 
-### 3.3 Usability Requirements
+## 3.3 Usability Requirements
 
 - **User Interface Design:**
   - The platform's user interface must be intuitive, with clear navigation and easy access to all functionalities.
@@ -484,5 +484,33 @@ By solving these problems, the software aims to improve the efficiency, transpar
 - **User Support:**
   - The platform should offer help features, including tutorials, FAQs, and customer support, to assist users in navigating the platform and resolving issues.
 
+## 3.4. Performance requirements
+
+## 3.5. Logical database requirements
+
+## 3.6. Design constraints
+
+## Design Constraints
+
+Design constraints refer to requirements that limit the options available to a designer by imposing immovable boundaries and restrictions. These constraints may arise from the need to integrate legacy systems, maintain specific data in online repositories, comply with external standards, or adhere to project limitations.
+
+### Examples of Design Constraints include:
+
+1. **Legacy System Integration:**
+   - The system must incorporate components of legacy or provided systems, which limits the design options in terms of technology, architecture, and compatibility.
+
+2. **Regulatory Compliance:**
+   - The design must comply with external standards and regulatory requirements, such as data protection laws or security standards, influencing the choice of technologies and implementation methods.
+
+3. **Project Limitations:**
+   - **Deadline:** The project must be completed by the end of the 2024-2 semester.
+   - **Human Resources:** No additional team members can be added, so all tasks must be managed with the current team.
+   - **Adaptation to Third-Party Specifications:** The design must adapt to specifications imposed by third parties, such as suppliers and logistics partners, which may require additional adjustments and constraints in development.
+
+These constraints define the boundaries within which the system must be designed and developed, ensuring that the project meets all specified requirements and expectations.
+ 
+
+# 4. Video 
+The video can be found in the link provided on the Deliverable.
 
  
