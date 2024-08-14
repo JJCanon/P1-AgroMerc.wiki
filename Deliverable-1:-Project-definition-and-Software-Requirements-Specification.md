@@ -16,8 +16,6 @@ This software product, named **AgroMerc**, will be a web service designed to fac
 
 ## 1.3.1 Product Perspective
 
-## 1.3.1 Product Perspective
-
 The **AgroMerc** platform is a standalone web application designed specifically for the agricultural sector in the Valle de Aburrá. It interacts with external payment systems and logistics providers for delivery. The platform will provide:
 
 - **User-friendly interfaces** for both farmers and consumers.
