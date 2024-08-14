@@ -488,12 +488,6 @@ By solving these problems, the software aims to improve the efficiency, transpar
 
 ## 3.6. Design constraints
 
-## Design Constraints
-
-Design constraints refer to requirements that limit the options available to a designer by imposing immovable boundaries and restrictions. These constraints may arise from the need to integrate legacy systems, maintain specific data in online repositories, comply with external standards, or adhere to project limitations.
-
-### Examples of Design Constraints include:
-
 1. **Legacy System Integration:**
    - The system must incorporate components of legacy or provided systems, which limits the design options in terms of technology, architecture, and compatibility.
 
@@ -505,7 +499,6 @@ Design constraints refer to requirements that limit the options available to a d
    - **Human Resources:** No additional team members can be added, so all tasks must be managed with the current team.
    - **Adaptation to Third-Party Specifications:** The design must adapt to specifications imposed by third parties, such as suppliers and logistics partners, which may require additional adjustments and constraints in development.
 
-These constraints define the boundaries within which the system must be designed and developed, ensuring that the project meets all specified requirements and expectations.
  
 
 # 4. Video 
