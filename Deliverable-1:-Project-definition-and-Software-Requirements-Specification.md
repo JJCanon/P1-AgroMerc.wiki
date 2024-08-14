@@ -20,28 +20,6 @@ The **AgroMerc** platform is a standalone web application designed specifically 
 
 - **User-friendly interfaces** for both farmers and consumers.
 - **Secure payment processing** through integrated payment gateways.
-## 1.3.2 Product Functions
-
-The **AgroMerc** platform provides the following key functions:
-
-- **User Registration and Management:** 
-  - Farmers and consumers can create accounts, manage profiles, and track their history.
-
-- **Product Listing and Search:** 
-  - Farmers can list products, set prices, and update availability.
-  - Consumers can search for products based on category.
-
-- **Direct Communication:** 
-  - An integrated messaging system to facilitate direct communication between farmers and consumers.
-
-- **Order Management:** 
-  - Consumers can place orders, and farmers can manage and fulfill these orders.
-
-- **Payment Processing:** 
-  - Secure payment options for transactions between farmers and consumers.
-
-- **Analytics and Reporting:** 
-  - Provide insights into sales, customer behavior, and product trends to farmers.
 
 ## 1.3.2 Product Functions
 
