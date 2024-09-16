@@ -6,7 +6,11 @@
 ### **1.3. Data Model**
 ## **2. Mockups**
 ## **3. Repository**
+
 ## **4. Video**
+[Enlace video](https://eafit-my.sharepoint.com/:v:/g/personal/arestrep12_eafit_edu_co/EZXah9CaaJpBin0N4xzrH6oBN5LVN5Ft5l9Ocz53a4gKuQ?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=0TY7WJ)
+
+Tarea: El usuario se tiene que registrar como cliente,luego iniciar sesion, agregar un elemento a la compra y no concretar la compra.
 ## **5.Project management**
 **What should we continue to do?**
    - Clear communication: Our team consistently communicated well, helping to address blockers quickly and maintain alignment on goals. 
