@@ -5,6 +5,13 @@
 ![image](https://github.com/user-attachments/assets/fd201abf-ac19-45ab-92ba-77b0dad30f5f)
 ### **1.3. Data Model**
 ## **2. Mockups**
+![WhatsApp Image 2024-09-16 at 7 22 52 PM](https://github.com/user-attachments/assets/7578fdff-ae21-4af4-afd7-9baa0f2379ef)
+![WhatsApp Image 2024-09-16 at 7 22 53 PM](https://github.com/user-attachments/assets/577526a6-470d-4359-8b04-e01acb543603)
+![WhatsApp Image 2024-09-16 at 7 22 53 PM (1)](https://github.com/user-attachments/assets/b2a425f2-f802-4b76-9c9c-a43695691f65)
+![WhatsApp Image 2024-09-16 at 7 22 53 PM (2)](https://github.com/user-attachments/assets/0af87341-6311-4398-97ae-cc110f11936c)
+![WhatsApp Image 2024-09-16 at 7 22 53 PM (3)](https://github.com/user-attachments/assets/397bbb7c-4664-45f5-afae-7ea0bac93ffe)
+![WhatsApp Image 2024-09-16 at 7 22 53 PM (4)](https://github.com/user-attachments/assets/a9a6368c-f54f-4a95-88e3-6f475763e1e8)
+
 ## **3. Repository**
 [Link board](https://github.com/users/JJCanon/projects/1)
 ## **4. Video**
