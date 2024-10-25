@@ -1,12 +1,15 @@
-# ST0251-2024-2-Deliverable3
+# Deliverable 3
 ## 1. Architecture & Data
 ### 1.1. Deployment Diagram
 
 ### 1.2. Component Diagram
+![367911645-fd201abf-ac19-45ab-92ba-77b0dad30f5f](https://github.com/user-attachments/assets/bf06fb3d-efa3-429e-b42b-79ffc7b76718)
 
 ### 1.3. Data Model
+![368006545-3812ea98-4a8e-41df-88bb-9bc4eecfd60a](https://github.com/user-attachments/assets/ad52e010-5787-4c31-b130-d3fdf6a5c495)
 
 ## 2. Corporate Image
+![pixelcut-export](https://github.com/user-attachments/assets/17be2559-7515-40fc-8b95-c020f5030a48)
 
 ## 3. Repository
 [Link](https://github.com/JJCanon/P1-AgroMerc/tree/JuanCanon)
