@@ -10,6 +10,11 @@
 
 ## 2. Corporate Image
 ![pixelcut-export](https://github.com/user-attachments/assets/17be2559-7515-40fc-8b95-c020f5030a48)
+![0b045f6f-f951-48f6-a1fc-23ef08253d85](https://github.com/user-attachments/assets/b419622c-261f-4a27-98dd-992943253407)
+![3a49b67b-fa20-468f-8ea7-4c24bd6e2bbb](https://github.com/user-attachments/assets/7fbcabb5-639b-45b7-9175-918887b9b91e)
+![f318590d-498e-4f60-8aaf-631bb7197e69](https://github.com/user-attachments/assets/4962d8bc-aae3-41ee-a6bd-6a0f493dc653)
+![b17e0eab-3fdf-40b1-86b6-a28e8ebfafa2](https://github.com/user-attachments/assets/13faa692-7af9-493e-a4b0-4d5e53c2c87e)
+
 
 ## 3. Repository
 [Link](https://github.com/JJCanon/P1-AgroMerc/tree/JuanCanon)
